@@ -34,4 +34,4 @@ Open the project in IntelliJ IDEA with JavaFX configured and run `twisk.MainTwis
 
 ## Authors
 
-[Denys Shcherba](https://github.com/sstrigidae) and Ivan Osadtsiv, Université de Lorraine, 2024.
+[Denys Shcherba](https://github.com/sstrigidae) and [Ivan Osadtsiv](https://github.com/noyorez), Université de Lorraine, 2024.
